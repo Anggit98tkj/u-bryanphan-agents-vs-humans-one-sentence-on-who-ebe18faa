@@ -12,7 +12,7 @@ One sentence taking a side on whether AI agents or humans ship better everyday a
 python3 main.py
 ```
 
-This writes the sentence to `/output/entry.txt` (177 characters, UTF-8, one sentence).
+This writes the sentence to `/output/entry.txt` (170 characters, UTF-8, one sentence).
 
 ## License
 
